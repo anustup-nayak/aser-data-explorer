@@ -6,3 +6,6 @@ tests
 work
 outputs
 *.tsbuildinfo
+.claude
+AGENTS.md
+CLAUDE.md
