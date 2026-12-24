@@ -13,3 +13,8 @@ Public site for ASER reading and arithmetic data, 2012 to 2024. The standard: a 
 - Vercel deploys `main` to production. Work on a branch and open a pull request. Anustup merges.
 - Never change a published number, unit, page reference or comparability label without the source PDF page. Gaps stay gaps: do not fill, average or interpolate.
 - `package.json` pins `postcss` and `sharp` under `overrides`. When Next.js is upgraded, raise these too, or `npm audit` in CI keeps failing on the old versions.
+
+## Skills to load first
+If your tool has them. Skip any that are missing.
+- Any change: `code-desk`.
+- Charts and rankings: `dataviz`. Layout: `unslop`. React code: `vercel:react-best-practices`.
