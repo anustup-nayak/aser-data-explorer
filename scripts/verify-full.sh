@@ -5,7 +5,10 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-export PATH="$PATH:/usr/lib/postgresql/16/bin:/opt/homebrew/opt/postgresql@16/bin:/usr/local/opt/postgresql@16/bin"
+# Use whichever PostgreSQL version is installed; the newest found wins.
+for dir in /usr/local/opt/postgresql*/bin /opt/homebrew/opt/postgresql*/bin /usr/lib/postgresql/*/bin; do
+  if [ -x "$dir/initdb" ]; then export PATH="$dir:$PATH"; fi
+done
 for tool in sqlite3 initdb pg_ctl createdb; do
   command -v "$tool" >/dev/null || { echo "verify-full: '$tool' is not installed" >&2; exit 2; }
 done

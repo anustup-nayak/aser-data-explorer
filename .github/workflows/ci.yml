@@ -20,5 +20,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm audit --omit=dev --audit-level=high
+      - name: Install the database tools the tests use
+        run: sudo apt-get update && sudo apt-get install -y postgresql sqlite3
       # Types, lint, build and all 73 tests, against a throwaway PostgreSQL
       - run: npm run verify:full
