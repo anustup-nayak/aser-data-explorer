@@ -45,3 +45,7 @@ next-env.d.ts
 
 # TypeScript incremental build cache
 tsconfig.tsbuildinfo
+
+# Personal Claude Code settings
+CLAUDE.local.md
+.claude/settings.local.json

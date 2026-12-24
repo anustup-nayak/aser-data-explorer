@@ -20,6 +20,5 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm audit --omit=dev --audit-level=high
-      - run: npx tsc --noEmit --incremental false
-      - run: npm run lint
-      - run: npm test
+      # Types, lint, build and all 73 tests, against a throwaway PostgreSQL
+      - run: npm run verify:full
